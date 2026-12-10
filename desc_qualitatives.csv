@@ -1,0 +1,56 @@
+﻿variable,modalité,effectif,%,mode
+Q1,Team 2,5,15.6,oui
+Q1,Team 6,5,15.6,oui
+Q1,Team 4,4,12.5,
+Q1,Team 5,4,12.5,
+Q1,Team 3,4,12.5,
+Q1,Team 1,4,12.5,
+Q1,Team 7,4,12.5,
+Q1,Team 8,2,6.2,
+Q2,Oui,32,100.0,oui
+Q3,A little,12,37.5,oui
+Q3,Moderately,11,34.4,
+Q3,Very much,5,15.6,
+Q3,Not at all,4,12.5,
+Q6,Oui,18,56.2,oui
+Q6,Non,14,43.8,
+Q7,15–30 min,10,31.2,oui
+Q7,30–45 min,8,25.0,
+Q7,More than 60 min,7,21.9,
+Q7,Less than 15 min,6,18.8,
+Q7,45–60 min,1,3.1,
+Q8,1–2 hours,12,37.5,oui
+Q8,0,8,25.0,
+Q8,5 or more hours,7,21.9,
+Q8,3–4 hours,5,15.6,
+Q9,0 drinks,15,46.9,oui
+Q9,1-3 drinks,7,21.9,
+Q9,7-13 drinks,5,15.6,
+Q9,4-6 drinks,3,9.4,
+Q9,14 or more drinks,2,6.2,
+Q10,Always alone,19,59.4,oui
+Q10,Mostly alone,9,28.1,
+Q10,"About half alone, half with other students",4,12.5,
+Q11,6 to less than 7 hours,13,40.6,oui
+Q11,5 to less than 6 hours,7,21.9,
+Q11,7 to less than 8 hours,6,18.8,
+Q11,Less than 5 hours,5,15.6,
+Q11,8 hours or more,1,3.1,
+Q12,3–4 days,15,46.9,oui
+Q12,1–2 days,12,37.5,
+Q12,5–6 days,3,9.4,
+Q12,0 days,2,6.2,
+Q14,Oui,29,90.6,oui
+Q14,Non,3,9.4,
+Q16,(c) Approximately once a week,14,43.8,oui
+Q16,(a) Only during the days immediately before exams,9,28.1,
+Q16,(d) Two or three times a week,7,21.9,
+Q16,(b) Less than once a week,2,6.2,
+Q17,Home / Accommodation (alone),27,84.4,oui
+Q17,University library / Efrei study rooms,2,6.2,
+Q17,With classmates / Group study,2,6.2,
+Q17,"Public places (cafés, parks)",1,3.1,
+Q18,3 to 6 days before,13,40.6,oui
+Q18,1 to 2 weeks before,9,28.1,
+Q18,Less than 3 days before,9,28.1,
+Q18,More than 2 weeks before,1,3.1,
