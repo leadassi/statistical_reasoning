@@ -1,0 +1,5 @@
+﻿catégorie,n,moyenne,écart-type,IC_bas,IC_haut,remarque
+(a) Only during the days immediately before exams,9,8.361,4.248,5.096,11.627,
+(b) Less than once a week,2,10.5,3.536,-21.266,42.266,n < 5 : IC très large
+(c) Approximately once a week,14,8.236,2.874,6.576,9.895,
+(d) Two or three times a week,7,10.036,3.331,6.956,13.116,
